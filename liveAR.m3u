@@ -952,7 +952,8 @@ https://bit.ly/3xYLaRh
 https://bit.ly/airmaxtvproooO
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://i.imgur.com/fMjhK06.png" group-title="BOLLYWOOD بوليود",📡MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-
+#EXTINF:-1 group-title="BOLLYWOOD بوليود" tvg-logo="https://i.imgur.com/XD1Tpet.png",Star Action HD
+http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/3/3b/Zee_Alwan_logo.png/250px-Zee_Alwan_logo.png" group-title="BOLLYWOOD بوليود",📡ZEE ALWAN
 http://93.184.10.248/ZeeAlwan/index.m3u8
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/3/3b/Zee_Alwan_logo.png/250px-Zee_Alwan_logo.png" group-title="BOLLYWOOD بوليود",📡ZEE ALWAN +
@@ -1457,6 +1458,8 @@ https://bit.ly/airmaxtvproooO
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yszVEyu.png" group-title="​🆁™ وثائقيDoc & History 🏛️",📡Asharq Discovery HD
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="​🆁™ وثائقيDoc & History 🏛️",Star World Middle East
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/SrOY6vepSht7siyL7hbbaCJ24wffxvObsXh7__9LGxpgdYJHa0TS-Ef93eAvgr9n60GcKy3xGA=s900-c-k-c0x00ffffff-no-rj" group-title="​🆁™ وثائقيDoc & History 🏛️",thaqafiya
 https://live-thaqafeyah.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/3oD1SxQ" group-title="​🆁™ وثائقيDoc & History 🏛️",📡ALJazeera 🏞️الجزيرة الوثائقية
@@ -1534,9 +1537,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6gZB1IC.png" group-title="Children أطفال",📡Spacetoon+
 http://149.100.11.235:8080/SPACETOONARABIC/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png" group-title="Children أطفال",Cartoon Network Arabic
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Children أطفال",Cartoon Network Arabic
 http://149.100.11.252:8000/play/a056/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Children أطفال",Nickelodeon Arabia
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/langfr-250px-Nickelodeon_2023_logo_%28outline%29.svg.png" group-title="Children أطفال",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Children أطفال",📡ROYA KIDS
 https://fast.kwikmotion.com/roya/kids/playlist.m3u8
