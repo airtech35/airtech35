@@ -44,8 +44,10 @@ https://balance.footballii.ir/hls2/bein1.m3u8
 https://balance.footballii.ir/hls2/bein2.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="⚽ BEIN SPORT ⚽",LIVE Test Bein3 
 https://balance.footballii.ir/hls2/bein3.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ BEIN SPORT ⚽",LIVE Test Bein1 ++
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ BEIN SPORT ⚽",LIVE Test Bein1 +
 https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4128.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ BEIN SPORT ⚽",LIVE Test Bein1 ++
+https://man1ted.com/watch/beee2.m3u8?md5=sQCrOGjXokgdlMNhKVJyNA&expires=1796631775
 
 #EXTINF:-1 tvg-id="Bein1" tvg-name="BEIN SPORTS 1 HD" tvg-logo="https://mchoumi.github.io/LOGOs/beINSports1.png" group-title="⚽ BEIN SPORT ⚽",BEIN SPORTS 1 HD 
 https://bein1.houdatv.workers.dev/live.m3u8?key=68452
