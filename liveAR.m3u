@@ -31,6 +31,8 @@ https://github.com/airtech35/airtech35/raw/refs/heads/airtech35-patch-1/coodeeai
 https://bit.ly/airmaxtvproooO
 #EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/13449275.54841bbb71180.png" group-title="⚽ BEIN SPORT ⚽",BEIN SPORTS NEWS
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="⚽ BEIN SPORT ⚽",beIN Sports HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ BEIN SPORT ⚽",LIVE
 https://cp11.adabmedia.com/hls2/bein1.m3u8
@@ -132,10 +134,7 @@ http://mmn.mypsx.net:1935/live/mmnhdsport/chunklist.m3u8
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 
 
-#EXTINF:0 group-title="⚽ BEIN SPORT ⚽" tvg-logo="https://bit.ly/4193wOv",📡LIVE 24 -01++
-http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
-
-➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
+➽──────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 
 
@@ -1020,6 +1019,8 @@ https://chwide02-i.akamaihd.net/watan_a_watar/abr_live/watan_a_watar/live_1080p/
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
+#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",Fatafeat
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN DRAMA
 http://ar.ycncdn.online/live/072/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies1 (HD)
@@ -1977,17 +1978,37 @@ https://bit.ly/airmaxtvproooO
 
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="🇩🇿الجزائرALGERIEN",📡AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8
-#EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="🇩🇿الجزائرALGERIEN",📡Amou Yazid TV
-http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-logo="" group-title="🇩🇿الجزائرALGERIEN",📡AL-ANEES TV
 http://185.9.2.18/chid_6213/index.m3u8
-
-#EXTINF:-1 tvg-id="TV2.dz" tvg-logo="" group-title="🇩🇿الجزائرALGERIEN",📡Echorouk TV
+#EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="🇩🇿الجزائرALGERIEN",One TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+#EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="🇩🇿الجزائرALGERIEN",Bahia TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
+#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="🇩🇿الجزائرALGERIEN",Echorouk TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
-#EXTINF:-1 tvg-id="TV2.dz" tvg-logo="" group-title="🇩🇿الجزائرALGERIEN",📡Ennahar TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
-#EXTINF:-1 tvg-id="TV2.dz" tvg-logo="" group-title="🇩🇿الجزائرALGERIEN",📡El Bilad TV
+#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="🇩🇿الجزائرALGERIEN",El Bilad TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿الجزائرALGERIEN",TV2
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-logo="https://i.imgur.com/507piHp.png" group-title="🇩🇿الجزائرALGERIEN",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="🇩🇿الجزائرALGERIEN",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="🇩🇿الجزائرALGERIEN",Echorouk News
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="🇩🇿الجزائرALGERIEN",Ennahar TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+
+
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HEDDAF TV" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.IeU4V5br8fCJjp-aLqlBGgHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="🇩🇿الجزائرALGERIEN",AL HEDDAF TV
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DZ | EL BILAD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/El_Bilad_%28journal%29.png/250px-El_Bilad_%28journal%29.png" group-title="🇩🇿الجزائرALGERIEN",EL BILAD
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DZ | AL HAYAT TV " tvg-logo="https://cdn.elhayat.dz/wp-content/uploads/2024/08/LOGO-ELHAYAT-.DZ_00000.png" group-title="🇩🇿الجزائرALGERIEN",AL HAYAT TV
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DZ | BAHIA TV " tvg-logo="https://www.algerianmediagateway.dz/tv/lugo/1736" group-title="🇩🇿الجزائرALGERIEN",BAHIA TV
+http://edge01.cdn.omxx.net:80/live/ar/dz/xx/bahia/index.m3u8
+
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
