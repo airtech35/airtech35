@@ -67,25 +67,45 @@ https://bein7.houdatv.workers.dev/live.m3u8?key=68452
 https://bein8.houdatv.workers.dev/live.m3u8?key=68452
 
 
+#EXTM3U
+#EXTINF:-1 tvg-name="beIN 1 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 1 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 1 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 1 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 2 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 2 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 2 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 2 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 3 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 3 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 3 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 3 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 4 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 4 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 4 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 4 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 5 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 5 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 5 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 5 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 6 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS6_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 6 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 6 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS6_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 6 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 7 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS7_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 7 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 7 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS7_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 7 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 8 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS8_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 8 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 8 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS8_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 8 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 9 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS9_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 9 FHD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="beIN 9 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS9_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 9 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 1 (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 2 (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 3 (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 4 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 5 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 6 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 7 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 8 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 9 (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 1 France (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports English 1 (1080p)
