@@ -546,20 +546,45 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 http://149.100.11.235:8080/NileSport/index.m3u8
 
 
+Alkass Eight (1080p)	http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8				AlkassEight.qa@SD				https://i.imgur.com/ADQkn9l.png	Sports		iptv-org-all.txt
+Alkass Five (1080p)			AlkassFive.qa@SD				https://i.imgur.com/6RGNGsM.png	Sports		iptv-org-all.txt
+Alkass Four (1080p)				AlkassFour.qa@SD				https://i.imgur.com/iDL65Wu.png	Sports		iptv-org-all.txt
+Alkass Nine (1080p)	http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8				AlkassNine.qa@SD				https://i.imgur.com/HZmyKrS.png	Sports		iptv-org-all.txt
+Alkass One (1080p)				AlkassOne.qa@SD				https://i.imgur.com/10mmlha.png	Sports		iptv-org-all.txt
+Alkass Seven (1080p)					AlkassSeven.qa@SD				https://i.imgur.com/3eyHP3S.png	Sports		iptv-org-all.txt
+Alkass SHOOF 2 (720p)	http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8				AlkassSHOOF2.qa@SD				https://shoof.alkass.net/assets/images/shoof2.png	Sports		iptv-org-all.txt
+Alkass SHOOF (1080p)	http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8				AlkassSHOOF.qa@SD				https://shoof.alkass.net/assets/images/shoof.png	Sports		iptv-org-all.txt
+Alkass Six (1080p)					AlkassSix.qa@SD				https://i.imgur.com/CrPSPSC.png	Sports		iptv-org-all.txt
+Alkass Ten (1080p)	http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8				AlkassTen.qa@SD				https://i.imgur.com/zbWYks3.png	Sports		iptv-org-all.txt
+Alkass Three (1080p)			AlkassThree.qa@SD				https://i.imgur.com/d57BdFh.png	Sports		iptv-org-all.txt
+Alkass Two (1080p)	
+
+
 #EXTINF:-1 tvg-id="AlkassOne.qa" tvg-logo="https://i.imgur.com/10mmlha.png" group-title="SPORT رياضية",📡Alkass One
-https://alkass.super-stv.workers.dev/alkass.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8	
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="SPORT رياضية",📡Alkass Two
-https://alkass.super-stv.workers.dev/alkass2.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-id="AlkassThree.qa" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="SPORT رياضية",📡Alkass Three
-https://alkass.super-stv.workers.dev/alkass3.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8		
 #EXTINF:-1 tvg-id="AlkassFour.qa" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="SPORT رياضية",📡Alkass Four
-https://alkass.super-stv.workers.dev/alkass4.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8	
 #EXTINF:-1 tvg-id="AlkassFive.qa" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="SPORT رياضية",📡Alkass Five
-https://alkass.super-stv.workers.dev/alkass5.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8		
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://shoof.alkass.net/assets/images/six.png" group-title="SPORT رياضية",📡alkass six
-https://storage.googleapis.com/livealkass-eu/alkass6-p/main.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://www.lyngsat.com/logo/tv/aa/al-kass-seven-qa.png" group-title="SPORT رياضية",📡Alkass Seven
-https://storage.googleapis.com/livealkass-eu/alkass7-p/main.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="SPORT رياضية",📡Alkass Eight
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8	
+#EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="SPORT رياضية",📡Alkass Nine
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8	
+#EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="SPORT رياضية",📡Alkass SHOOF
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8		
+#EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="SPORT رياضية",📡Alkass SHOOF 2
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="SPORT رياضية",📡Alkass Ten
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8		
+
 #EXTINF:-1 group-title="SPORT رياضية",ON SPORTS AUTO
 https://fastly.live.brightcove.com/6386028928112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYwMjg5MjgxMTIifQ.7pBZHXb93BJ47HBrEiPQvSquoHi92NStYSX3JKYcznQ/playlist-hls.m3u8
 
