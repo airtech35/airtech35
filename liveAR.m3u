@@ -841,6 +841,42 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
+
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Showcase
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Action
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Hollywood
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Mezze
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Family
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Yahala
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Yahala Bil Arabi
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Series Prime
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Premiere
+http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Cartoon Network MENA
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",BBC Earth Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",National Geographic Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",National Geographic Wild Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Cartoonito MENA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Animal Planet Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",BabyTV MENA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="🆁™ أخبارWorld News 🌍",📡الاخبارNEWS📰
 https://bit.ly/3xYLaRh
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="🆁™ أخبارWorld News 🌍",📡📰كيف احصل على الكود
@@ -1797,6 +1833,8 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿الجزائرALGERIEN",TV2
 http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿الجزائرALGERIEN",TV2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-logo="https://i.imgur.com/507piHp.png" group-title="🇩🇿الجزائرALGERIEN",4Kids TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="🇩🇿الجزائرALGERIEN",Amou Yazid TV
