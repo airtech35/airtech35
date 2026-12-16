@@ -782,51 +782,50 @@ https://chwide05-i.akamaihd.net/shaghaf/abr_live/shaghaf/live_1080p/chunks.m3u8?
 https://chwide02-i.akamaihd.net/watan_a_watar/abr_live/watan_a_watar/live_1080p/chunks.m3u8?bpkio_serviceid=460b491b917d41857028a3b519b98c96
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
-
-
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN DRAMA
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN DRAMA
 http://ar.ycncdn.online/live/072/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies1 (HD)
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Movies1 (HD)
 http://ar.ycncdn.online/live/076/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 2 (HD)
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Movies 2 (HD)
 http://ar.ycncdn.online/live/077/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 3 (HD)
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Movies 3 (HD)
 http://ar.ycncdn.online/live/078/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 4 (HD)
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Movies 4 (HD)
 http://ar.ycncdn.online/live/079/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN series 1 (HD)
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN series 1 (HD)
 http://ar.ycncdn.online/live/080/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN series 2 (HD)
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN series 2 (HD)
 http://ar.ycncdn.online/live/081/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Fatafeat
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Fatafeat
 http://ar.ycncdn.online/live/073/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Gourmet
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Gourmet
 http://ar.ycncdn.online/live/074/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN JeemTV
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN JeemTV
 http://ar.ycncdn.online/live/075/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Boomerang
+#EXTINF:-1 tvg-logo="" group-title="beIN STREAM VIP",beIN Boomerang
 http://ar.ycncdn.online/live/082/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Series 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Series 2
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 1 Premiere
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 2 Action
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 3 Drama
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Movies 4 Family
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Drama 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",beIN Gourmet
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",JeemTV
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Between Entertainment",Baraem
+#EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-name="Baraem" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="beIN STREAM VIP",Baraem
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+#EXTINF:-1 tvg-id="beINDrama1.qa@SD" tvg-name="beIN Drama 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="beIN STREAM VIP",beIN Drama 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINGourmet.qa@SD" tvg-name="beIN Gourmet" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="beIN STREAM VIP",beIN Gourmet
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-name="beIN Movies 1 Premiere" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="beIN STREAM VIP",beIN Movies 1 Premiere
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-name="beIN Movies 2 Action" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="beIN STREAM VIP",beIN Movies 2 Action
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-name="beIN Movies 3 Drama" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="beIN STREAM VIP",beIN Movies 3 Drama
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-name="beIN Movies 4 Family" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="beIN STREAM VIP",beIN Movies 4 Family
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 tvg-id="beINSeries1.qa@SD" tvg-name="beIN Series 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="beIN STREAM VIP",beIN Series 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSeries2.qa@SD" tvg-name="beIN Series 2" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="beIN STREAM VIP",beIN Series 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="beIN STREAM VIP",JeemTV
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
@@ -1144,9 +1143,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6gZB1IC.png" group-title="Children أطفال",📡Spacetoon+
 http://149.100.11.235:8080/SPACETOONARABIC/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Children أطفال",Cartoon Network Arabic
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Cartoon_Network_Arabic_logo.png" group-title="Children أطفال",Cartoon Network Arabic
 http://149.100.11.252:8000/play/a056/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/langfr-250px-Nickelodeon_2023_logo_%28outline%29.svg.png" group-title="Children أطفال",Nickelodeon Arabia
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Children أطفال",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Children أطفال",📡ROYA KIDS
 https://fast.kwikmotion.com/roya/kids/playlist.m3u8
@@ -1298,7 +1297,7 @@ http://185.9.2.18/chid_378/index.m3u8
 http://185.9.2.18/chid_379/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-name="MBC+ Power" tvg-country="AE" tvg-language="English" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="MBC أم بي سي",MBC+ Power
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
-#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title=""MBC أم بي سي",MBC+ Variety
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="MBC أم بي سي",MBC+ Variety
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mLXFwsgLUH8xbGK7kgael74oOUHBD__uXsg6XjbvYkF-U=s900-c-k-c0x00ffffff-no-rj" group-title="MBC أم بي سي",📡MBC-Persia (4K)
@@ -1335,6 +1334,17 @@ https://bit.ly/3xYLaRh
 https://github.com/airtech35/airtech35/raw/refs/heads/airtech35-patch-1/coodeeair.mp4
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="ROTANA روتانا",📡 airmax النسخة المدفوعة
 https://bit.ly/airmaxtvproooO
+#EXTINF:-1 tvg-id="LBC.sa@SD" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" group-title="ROTANA روتانا" tvg-name="LBC" availability="available",LBC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaKSA.sa@SD" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="ROTANA روتانا" tvg-name="Rotana Cinema KSA" availability="available",Rotana Cinema KSA
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaClassic.sa@SD" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="ROTANA روتانا" tvg-name="Rotana Classic" availability="available",Rotana Classic
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaClip.sa@SD" tvg-logo="https://i.imgur.com/nhREk0o.png" group-title="ROTANA روتانا" tvg-name="Rotana Clip" availability="available",Rotana Clip
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaMusic.sa@SD" tvg-logo="https://i.imgur.com/2zFQbQi.png" group-title="ROTANA روتانا" tvg-name="Rotana Music" availability="available",Rotana Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
+
 
 #EXTINF:0 type="stream" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="ROTANA روتانا" http-referrer="https://rotana.net/",📡 روتانا سينما 
 http://185.9.2.18/chid_288/index.m3u8
@@ -1365,8 +1375,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-panorama-fm/ea22f3856a1b772f7
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51681c87f8ad/index.m3u8
 #EXTINF:-1 tvg-id="RotanaPlus(English).fr(m3u4u)" tvg-name="ROTANA AFLAM+" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402547.webp" group-title="ROTANA روتانا",📡ROTANA AFLAM+
 https://cdn1.iptvcdn.tv/mcnc/ROTANA_AFLAMPLUS/playlist.m3u8?token=demo
-
-
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
@@ -1416,11 +1424,11 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1
 http://185.9.2.18/chid_387/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_LBC_International_%28Lebanon%29.png" group-title="🇱🇧LEBANON لبنان",📡LBC International
 http://185.9.2.18/chid_521/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Al_Jadeed_TV_LOGO_2018.jpg" group-title="🇱🇧LEBANON لبنان",📡ALJADEED
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="🇱🇧LEBANON لبنان",📡ALJADEED
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Al_Jadeed_TV_LOGO_2018.jpg" group-title="🇱🇧LEBANON لبنان",📡ALJADEED
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="🇱🇧LEBANON لبنان",📡ALJADEED
 http://41.205.93.154/ALJADEED/index.m3u8
-#EXTINF:-1 tvg-id="otvlebanon.lb" tvg-name="AR | [LIB] OTV " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/OTV_red.jpg" group-title="🇱🇧LEBANON لبنان",📡OTV
+#EXTINF:-1 tvg-id="otvlebanon.lb" tvg-name="AR | [LIB] OTV " tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="🇱🇧LEBANON لبنان",📡OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Lb| LBC Sat" tvg-name="AR | [LIB] LBC " tvg-logo="https://bit.ly/42tbgMf" group-title="🇱🇧LEBANON لبنان",📡LBC
 http://185.9.2.18/chid_327/index.m3u8
@@ -1604,7 +1612,7 @@ https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="🇮🇶العراق IRAQ",📡Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
 #EXTINF:-1  tvg-id="" tvg-logo="https://github.com/abidm8/iptv.ara/blob/main/img/samirra.iq.png?raw=true" group-title="🇮🇶العراق IRAQ",📡Samirra
-https://live.bradosti.net/live/samaraweb_playlist.m3u8
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiya.iq" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="🇮🇶العراق IRAQ",📡Al-Sharqiya 🇮🇶
 https://indexforce.com/tvhighres/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaNews.iq" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="🇮🇶العراق IRAQ",📡Al Sharqiya News
@@ -1623,7 +1631,7 @@ https://live.i-news.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IraqFuture.iq@SD" tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="🇮🇶العراق IRAQ",📡Iraq Future
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="🇮🇶العراق IRAQ",📡Zagros
-https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇮🇶العراق IRAQ",📡Althaqalayn TV🇮🇶
 https://live.thaqalayn.tv/hls/thaqalayn/1_2/index.m3u8
 #EXTINF:-1 tvg-id="EmanTv.iq" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="🇮🇶العراق IRAQ",📡EmanTv
