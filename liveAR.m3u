@@ -859,21 +859,23 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Showcase
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="OSN VIP",OSN Showcase
 http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Action
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="OSN VIP",OSN Movies Action
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Hollywood
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="OSN VIP",OSN Movies Hollywood
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Mezze
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="OSN VIP",OSN Mezze
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Family
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="OSN VIP",OSN Family
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Yahala
+#EXTINF:-1 tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="OSN VIP",OSN Showcase Classics
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="OSN VIP",OSN Yahala
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Yahala Bil Arabi
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="OSN VIP",OSN Yahala Bil Arabi
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Series Prime
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="OSN VIP",OSN Series Prime
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Premiere
 http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
@@ -1123,6 +1125,8 @@ https://bit.ly/3xYLaRh
 https://github.com/airtech35/airtech35/raw/refs/heads/airtech35-patch-1/coodeeair.mp4
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="​🆁™ وثائقيDoc & History 🏛️",📡 airmax النسخة المدفوعة
 https://bit.ly/airmaxtvproooO
+#EXTINF:-1 group-title="​🆁™ وثائقيDoc & History 🏛️" tvg-logo="https://i.postimg.cc/FKrp6jS2/D-x-Mmbt-400x400.jpg",عالم الجزيرة
+https://amg00222-amg00222c5-amgplt0797.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00222-amg00222c5-amgplt0797/cb7e3e4f7b726f8f929e376cd5f94aa58f00618b0237853f3ba255c67f92170c81b6a0c7be1fcdf96de24094385631004262d519ce647d9e803fe05a240d4920d8c7eb2fc9981602a285506e75a32f1f54ee7c508979073decdc2e2ab66ee1375143a55d3f1b63dce649ea304bd5f14acb237cecf88f1a6039455a9c5a43e6a64ebb84993938a470b1ed4513c03f32b2d11996cd0cddd59618c71cd869f50a9d8283d3914fdfd38e62ac5eac6447007328cdce2ccb8970b9d893653cdc4229401f47efecc6ad1972d5110118faae9bbd64a94799c423d83936f651c949d57d8b3ffa0aeae34ba3f8ed8c12473af6c2093b55ca83a18ee87b3abe1493c88ff75f5ebac3432234a307d926387699f9df0d94c667f3dc408cb2684756aaf6449f8efc87e1a4ff29f6449a9d88f254434a704a058353b09f1fb443b05da6da1633484c4da39750ca92832e5a0b4e829310d71c0ba9daf9e0b56f6b902d713de964ca15107ec0462e16a53aee8d726d852c0b9f3038e95966d612b2bb23f8e8d7ec103efa8d961baa39baef73b89a03ad7e725812a3cd225e48490fb984013a357bd04cf0d6908e1d6101e8e483f9c4432a755a7d335cb9cb8d00f31e37466774eb7c64065e1f059205d81bb06a2b211db9d557316b0ee1273224e7dd5f173a3ed6a0b5f07787dd09f4e08def84bdccc5f4a92212256c04f2a58458b21946737b53baa205297c66774df09cc5e998cf3b80cc24e2146b1a76ddab57600756616c039fd0398305a29e12ad948a599dbacd30508c30a74e25abe4fe5fabb9cf931f42c4fb1a4836cc9330d33a6de607c4278de575da9b5c125369131f8cdd02bf1792f7aeea07d66ca146087baa5fbe9fe8bc9f2660e283593a3c071a433102360f04aad5d8614f2ab9e569b613beba00fd0c016b7f6ad180095283a8441d9a346c69eaf598dce3995562a7049354c76411a95e095c839d6c90fbc09bd7887b5b12d6baaa0ed78c8783c5dacf664e03633e9ecb3c042089c69171e80d147bf8f1dabd692d7ef8adc2c0ffcb71f3e8/171/1920x1080_4300000/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CL22wwo.png" group-title="​🆁™ وثائقيDoc & History 🏛️",📡Asharq Documentary HD
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yszVEyu.png" group-title="​🆁™ وثائقيDoc & History 🏛️",📡Asharq Discovery HD
@@ -1782,21 +1786,26 @@ https://fastly.live.brightcove.com/1843521635140662966/eu-west-1/6057955906001/e
 #EXTINF:-1 group-title="🇪🇬المصرية Egypt",ON E
 https://fastly.live.brightcove.com/1843587421941170322/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NDM1ODc0MjE5NDExNzAzMjIifQ.r6YCffy47zkO1b8ng0w4Cxe8QVIsrat2RiuQrGYemyk/playlist-hls.m3u8
 
-
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",CBC
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",CBC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",CBC Sofra
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",Al Qahera News
+#EXTINF:-1 tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="🇪🇬المصرية Egypt",Al Qahera News
 http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",Extra News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",Extra Live
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="🇪🇬المصرية Egypt",CBC
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="🇪🇬المصرية Egypt",CBC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="🇪🇬المصرية Egypt",CBC Sofra
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="🇪🇬المصرية Egypt",DMC
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="🇪🇬المصرية Egypt",DMC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="🇪🇬المصرية Egypt",Extra Live
 http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
-#EXTINF:-1 group-title="🇪🇬المصرية Egypt",Hya TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="🇪🇬المصرية Egypt",Extra News
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="🇪🇬المصرية Egypt",Hya TV
 http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+
+
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="🇲🇦المغربMAROCCO",📡المغربMAROCCO
@@ -2163,6 +2172,16 @@ https://raw.githubusercontent.com/fraudiay79/strm/refs/heads/main/platforms/link
 https://live.yementv.tv/memfs/c8fe49a3-b1ca-4d14-9d78-498e8bad4f76_fast_output_0.m3u8
 #EXTINF:-1 tvg-id="AlMasirah.ye" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbK-8cwd9R7E6dp8D8fU-jTM2om1pV8MwJ7w&s" group-title="🇾🇪اليمن Yemen",📡sabatv
 https://customer-3vpb08qc4qpx63x3.cloudflarestream.com/2a5394acce5a14681679293298e5e943/manifest/video.m3u8
+
+#EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-logo="https://i.imgur.com/H5Oi2NS.png" group-title="🇾🇪اليمن Yemen",Yemen Shabab Channel
+http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
+#EXTINF:-1 tvg-id="AdenTV.ye@SD" tvg-logo="https://i.imgur.com/ut3fI8D.png" group-title="🇾🇪اليمن Yemen",Aden TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+#EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="🇾🇪اليمن Yemen",AIC TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+#EXTINF:-1 tvg-id="AlHawyah.ye@SD" tvg-logo="https://i.imgur.com/PbzccXt.png" group-title="🇾🇪اليمن Yemen",Al-Hawyah
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
+
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="🇲🇷موريتانياMauritania‎",📡 🇲🇷موريتانياMauritania
