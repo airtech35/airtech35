@@ -32,9 +32,9 @@ https://bit.ly/airmaxtvproooO
 #EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/13449275.54841bbb71180.png" group-title="⚽ BEIN SPORT ⚽",BEIN SPORTS NEWS
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="⚽ BEIN SPORT ⚽",beIN Sports HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports News
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
 #EXTINF:-1 tvg-name="bein sports türkiye"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-10-2a110304-74ab-4e7e-a458-5e29723b508c.jpg"tvg-chno=""group-title="⚽ BEIN SPORT ⚽":http-referrer="",bein sports türkiye
 https://andam.uk/ytlive/beinsport/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ BEIN SPORT ⚽",LIVE
@@ -53,11 +53,11 @@ https://balance.footballii.ir/hls2/bein2.m3u8
 https://balance.footballii.ir/hls2/bein3.m3u8
 
 #EXTINF:-1 tvg-name="FALCON 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/eatoqkLf.jpg"tvg-chno=""group-title="⚽ BEIN SPORT ⚽":http-referrer="",FALCON 1
-http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8
 #EXTINF:-1 tvg-name="FALCON 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/eatoqkLf.jpg"tvg-chno=""group-title="⚽ BEIN SPORT ⚽":http-referrer="",FALCON 2
-http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_2/index.m3u8
 #EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="⚽ BEIN SPORT ⚽":http-referrer="",ASO SPORT
-http://edge01.cdn.omxx.net/live/ku/ku/unit/aso_sport/index.m3u8
+http://edge02.cdn.omxx.net/live/ku/ku/unit/aso_sport/index.m3u8
 #EXTINF:-1 tvg-name="Alwan Sport 2"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="⚽ BEIN SPORT ⚽":http-referrer="",Alwan Sport 2
 https://andam.uk/ytlive/alwansport/index.m3u8
 #EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="⚽ BEIN SPORT ⚽":http-referrer="",Alwan Sport 5
@@ -86,75 +86,75 @@ https://bein8.houdatv.workers.dev/live.m3u8?key=68452
 
 #EXTM3U
 #EXTINF:-1 tvg-name="beIN 1 FHD" tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN 4K
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-name="beIN 1 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 1 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 1 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 1 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 2 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 2 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 2 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 2 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 3 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 3 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 3 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 3 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 4 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 4 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 4 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 4 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 5 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 5 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 5 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 5 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 6 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS6_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 6 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 6 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS6_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 6 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 7 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS7_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 7 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 7 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS7_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 7 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 8 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS8_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 8 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 8 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS8_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 8 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 9 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS9_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 9 FHD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="beIN 9 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS9_DIGITAL_Mono.png" group-title="⚽ BEIN SPORT ⚽",beIN 9 HD
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 1 France
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports English 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 2
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 3
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 4
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 5
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 6
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 7
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports Xtra 9
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 1 Turk
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 2 Turk
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="⚽ BEIN SPORT ⚽",beIN Sports 3 Turk
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="⚽ BEIN SPORT ⚽",LIVE Test 01
 https://hls.buzworld.site/live1/master.m3u8
@@ -267,29 +267,29 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 #EXTINF:-1 tvg-id="ext"tvg-logo="" group-title="SPORT رياضية",📡NileSport
 http://149.100.11.235:8080/NileSport/index.m3u8
 #EXTINF:-1 tvg-id="AlkassOne.qa" tvg-logo="https://i.imgur.com/10mmlha.png" group-title="SPORT رياضية",📡Alkass One
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8	
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8	
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/8w61kFX.png" group-title="SPORT رياضية",📡Alkass Two
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
 #EXTINF:-1 tvg-id="AlkassThree.qa" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="SPORT رياضية",📡Alkass Three
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8		
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8		
 #EXTINF:-1 tvg-id="AlkassFour.qa" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-title="SPORT رياضية",📡Alkass Four
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8	
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8	
 #EXTINF:-1 tvg-id="AlkassFive.qa" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="SPORT رياضية",📡Alkass Five
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8		
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8		
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://shoof.alkass.net/assets/images/six.png" group-title="SPORT رياضية",📡alkass six
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://www.lyngsat.com/logo/tv/aa/al-kass-seven-qa.png" group-title="SPORT رياضية",📡Alkass Seven
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="SPORT رياضية",📡Alkass Eight
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8	
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8	
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="SPORT رياضية",📡Alkass Nine
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8	
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8	
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-title="SPORT رياضية",📡Alkass SHOOF
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8		
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8		
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="SPORT رياضية",📡Alkass SHOOF 2
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
 #EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="SPORT رياضية",📡Alkass Ten
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8		
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8		
 
 #EXTINF:-1 group-title="SPORT رياضية",ON SPORTS AUTO
 https://fastly.live.brightcove.com/6386028928112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYwMjg5MjgxMTIifQ.7pBZHXb93BJ47HBrEiPQvSquoHi92NStYSX3JKYcznQ/playlist-hls.m3u8
@@ -823,82 +823,82 @@ http://ar.ycncdn.online/live/075/index.m3u8
 http://ar.ycncdn.online/live/082/index.m3u8
 
 #EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-name="Baraem" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="beIN STREAM VIP",Baraem
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
 #EXTINF:-1 tvg-id="beINDrama1.qa@SD" tvg-name="beIN Drama 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="beIN STREAM VIP",beIN Drama 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINGourmet.qa@SD" tvg-name="beIN Gourmet" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="beIN STREAM VIP",beIN Gourmet
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-name="beIN Movies 1 Premiere" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="beIN STREAM VIP",beIN Movies 1 Premiere
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-name="beIN Movies 2 Action" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="beIN STREAM VIP",beIN Movies 2 Action
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-name="beIN Movies 3 Drama" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="beIN STREAM VIP",beIN Movies 3 Drama
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-name="beIN Movies 4 Family" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="beIN STREAM VIP",beIN Movies 4 Family
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="beINSeries1.qa@SD" tvg-name="beIN Series 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="beIN STREAM VIP",beIN Series 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINSeries2.qa@SD" tvg-name="beIN Series 2" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="beIN STREAM VIP",beIN Series 2
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="beIN STREAM VIP",JeemTV
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
 
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="Alfa OSN",Al Yawm
-http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 #EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="Alfa OSN",Cinema 1
-http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="Alfa OSN",Cinema 2
-http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="Fann.ae@SD" tvg-name="Fann" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="Alfa OSN",Fann
-http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="Alfa OSN",Fatafeat
-http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="OSN VIP",OSN Showcase
-http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="OSN VIP",OSN Movies Action
-http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="OSN VIP",OSN Movies Hollywood
-http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="OSN VIP",OSN Mezze
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="OSN VIP",OSN Family
-http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="OSN VIP",OSN Showcase Classics
-http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="OSN VIP",OSN Yahala
-http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="OSN VIP",OSN Yahala Bil Arabi
-http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="OSN VIP",OSN Series Prime
-http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",OSN Movies Premiere
-http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Cartoon Network MENA
-http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",BBC Earth Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",National Geographic Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",National Geographic Wild Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Cartoonito MENA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",Animal Planet Europe
-http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",BabyTV MENA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",TCM Middle East
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="" group-title="OSN VIP",TCM Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
@@ -1361,10 +1361,11 @@ http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:-1 tvg-id="13thstreet.de" tvg-name="MBC ACTION" tvg-logo="https://pbs.twimg.com/profile_images/705029909643661313/sH8E6qhX_400x400.jpg" group-title="MBC أم بي سي",📡MBC Max
 http://185.9.2.18/chid_379/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-name="MBC+ Power" tvg-country="AE" tvg-language="English" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="MBC أم بي سي",MBC+ Power
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="MBC أم بي سي",MBC+ Variety
-http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
-
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-logo="" group-title="MBC أم بي سي",📡MBC+ Etisalat
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mLXFwsgLUH8xbGK7kgael74oOUHBD__uXsg6XjbvYkF-U=s900-c-k-c0x00ffffff-no-rj" group-title="MBC أم بي سي",📡MBC-Persia (4K)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://upload.wikimedia.org/wikipedia/ar/5/51/Wanasah.png" group-title="MBC أم بي سي",📡MY-MBC Wanasah  (4K)
@@ -1463,7 +1464,7 @@ https://cdn.streamlane.tv/hls/ltv/1_0/index.m3u8
 #EXTINF:-1 tvg-id="LanaTV.lb" tvg-logo="https://yt3.googleusercontent.com/1XPmyKLFFYvDqgjhXXBmqg64K-NDK69CvwO87r699GO57F7hKvmv0PPZN6NTuOJRtJy9T8-1=s900-c-k-c0x00ffffff-no-rj" group-title="Syria سورية",📡Syria Satellite
 http://185.9.2.18/chid_423/index.m3u8
 #EXTINF:-1 tvg-id="LanaTV.lb" tvg-logo="https://yt3.googleusercontent.com/1XPmyKLFFYvDqgjhXXBmqg64K-NDK69CvwO87r699GO57F7hKvmv0PPZN6NTuOJRtJy9T8-1=s900-c-k-c0x00ffffff-no-rj" group-title="Syria سورية",📡Syrian News Channel
-http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 #EXTINF:-1 tvg-id="LanaTV.lb" tvg-logo="https://shahid.mbc.net/mediaObject/00ec1622-d0ff-4611-9660-c57de33ecaff?height=auto&width=288&croppingPoint=&version=1&type=webp" group-title="Syria سورية",📡AL Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSK.sk@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="Syria سورية",📡Prima
@@ -1787,23 +1788,23 @@ https://fastly.live.brightcove.com/1843521635140662966/eu-west-1/6057955906001/e
 https://fastly.live.brightcove.com/1843587421941170322/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NDM1ODc0MjE5NDExNzAzMjIifQ.r6YCffy47zkO1b8ng0w4Cxe8QVIsrat2RiuQrGYemyk/playlist-hls.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="🇪🇬المصرية Egypt",Al Qahera News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="🇪🇬المصرية Egypt",CBC
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="🇪🇬المصرية Egypt",CBC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="🇪🇬المصرية Egypt",CBC Sofra
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="🇪🇬المصرية Egypt",DMC
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="🇪🇬المصرية Egypt",DMC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="🇪🇬المصرية Egypt",Extra Live
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="🇪🇬المصرية Egypt",Extra News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="🇪🇬المصرية Egypt",Hya TV
-http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
@@ -1864,15 +1865,15 @@ https://tv.elyssatv.com/live/master.m3u8
 https://streaming.toutech.net/live/jtv/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="🇹🇳تونسTUNISIE",Hannibal TV
-http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇹🇳تونسTUNISIE",Tunisna TV
-http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇹🇳تونسTUNISIE",Elhiwar Ettounsi TV
-http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇹🇳تونسTUNISIE",Telvza TV
-http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🇹🇳تونسTUNISIE",Attessia TV
-http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
 #EXTINF:-1 tvg-id="ext"tvg-logo="https://bit.ly/jpgairmaxtv" group-title="🇩🇿الجزائرALGERIEN",📡 🇩🇿الجزائرALGERIEN
@@ -1885,35 +1886,35 @@ https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-logo="" group-title="🇩🇿الجزائرALGERIEN",📡AL-ANEES TV
 http://185.9.2.18/chid_6213/index.m3u8
 #EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="🇩🇿الجزائرALGERIEN",One TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 #EXTINF:-1 tvg-id="BahiaTV.dz@SD" tvg-logo="https://i.imgur.com/RvfNxIw.png" group-title="🇩🇿الجزائرALGERIEN",Bahia TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="🇩🇿الجزائرALGERIEN",Echorouk TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="ElBiladTV.dz@SD" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="🇩🇿الجزائرALGERIEN",El Bilad TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿الجزائرALGERIEN",TV2
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿الجزائرALGERIEN",TV2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" tvg-logo="https://i.imgur.com/507piHp.png" group-title="🇩🇿الجزائرALGERIEN",4Kids TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="🇩🇿الجزائرALGERIEN",Amou Yazid TV
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="🇩🇿الجزائرALGERIEN",Echorouk News
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="🇩🇿الجزائرALGERIEN",Ennahar TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="DZ | AL HEDDAF TV" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.IeU4V5br8fCJjp-aLqlBGgHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="🇩🇿الجزائرALGERIEN",AL HEDDAF TV
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ar/dz/xx/el_heddaf/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DZ | EL BILAD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/El_Bilad_%28journal%29.png/250px-El_Bilad_%28journal%29.png" group-title="🇩🇿الجزائرALGERIEN",EL BILAD
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_bilad/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DZ | AL HAYAT TV " tvg-logo="https://cdn.elhayat.dz/wp-content/uploads/2024/08/LOGO-ELHAYAT-.DZ_00000.png" group-title="🇩🇿الجزائرALGERIEN",AL HAYAT TV
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DZ | BAHIA TV " tvg-logo="https://www.algerianmediagateway.dz/tv/lugo/1736" group-title="🇩🇿الجزائرALGERIEN",BAHIA TV
-http://edge01.cdn.omxx.net:80/live/ar/dz/xx/bahia/index.m3u8
+http://edge02.cdn.omxx.net:80/live/ar/dz/xx/bahia/index.m3u8
 
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
@@ -2123,11 +2124,11 @@ https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="MarinaTV.kw" tvg-logo="https://i.imgur.com/F2PzEaw.png" group-title="🇰🇼الكويت Kuwait",📡Marina TV
 https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇰🇼الكويت Kuwait",Al-Bawadi TV
-http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇰🇼الكويت Kuwait",Alrai TV
-http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇰🇼الكويت Kuwait",Alshahed TV
-http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 group-title="🇰🇼الكويت Kuwait" tvg-logo="https://raw.githubusercontent.com/280b9f9b/IPTVList/main/TVChannels/Kuwait FM 103.7.png" ,Kuwait FM 103.7
 https://kwtkrdota.cdn.mangomolo.com/kfmrdo/kfmrdo.stream_aac/index.m3u8
 #EXTINF:-1 group-title="🇰🇼الكويت Kuwait" tvg-logo="https://raw.githubusercontent.com/280b9f9b/IPTVList/main/TVChannels/AlQuran Alkarem 98.9.png" ,AlQuran Alkarem 98.9
@@ -2174,13 +2175,13 @@ https://live.yementv.tv/memfs/c8fe49a3-b1ca-4d14-9d78-498e8bad4f76_fast_output_0
 https://customer-3vpb08qc4qpx63x3.cloudflarestream.com/2a5394acce5a14681679293298e5e943/manifest/video.m3u8
 
 #EXTINF:-1 tvg-id="YemenShababChannel.ye@SD" tvg-logo="https://i.imgur.com/H5Oi2NS.png" group-title="🇾🇪اليمن Yemen",Yemen Shabab Channel
-http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
 #EXTINF:-1 tvg-id="AdenTV.ye@SD" tvg-logo="https://i.imgur.com/ut3fI8D.png" group-title="🇾🇪اليمن Yemen",Aden TV
-http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
 #EXTINF:-1 tvg-id="AICTV.ye@SD" tvg-logo="https://i.imgur.com/klCgyAL.png" group-title="🇾🇪اليمن Yemen",AIC TV
-http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
 #EXTINF:-1 tvg-id="AlHawyah.ye@SD" tvg-logo="https://i.imgur.com/PbzccXt.png" group-title="🇾🇪اليمن Yemen",Al-Hawyah
-http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 
 ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ ➽───────────────❥ 
 
